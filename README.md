@@ -32,3 +32,10 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 MIT — see `LICENSE`. `vendor/makefun-game.ts` is the make.fun kit file,
 copied unchanged.
+
+
+![make.fun badge](https://make.fun/badge/best-card-game-20261218-0000.svg)
+![rank](https://make.fun/badge/best-card-game-20261218-0000/txert6/aether-duel/rank.svg)
+![reward](https://make.fun/badge/best-card-game-20261218-0000/txert6/aether-duel/reward.svg)
+
+Bounty: https://make.fun/bounty/best-card-game-20261218-0000
